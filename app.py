@@ -3,7 +3,7 @@ import requests
 
 app = Flask(__name__)
 
-API_KEY = "16db83fcc33a038b2aaf67b203c279de"
+API_KEY = "YOUR_API_KEY_HERE"
 
 
 @app.route("/", methods=["GET", "POST"])
